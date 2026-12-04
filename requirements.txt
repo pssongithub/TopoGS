@@ -1,0 +1,31 @@
+# Core numerical and geometry dependencies
+numpy==1.24.3
+Pillow
+tqdm
+plyfile
+opencv-python
+matplotlib
+scipy
+scikit-image
+scikit-learn
+open3d
+trimesh
+pymeshlab
+shapely
+tensorboard==2.12.0
+protobuf==4.25.0
+chamferdist
+
+# Metric3D inference
+mmcv-lite==2.2.0
+mmengine==0.10.7
+timm==1.0.24
+iopath==0.1.10
+termcolor>=2.0
+
+# Plane segmentation
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git
+
+# CUDA extensions shipped with this repository
+submodules/diff-plane-rasterization
+submodules/simple-knn
